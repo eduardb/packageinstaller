@@ -222,6 +222,12 @@ ApplicationWindow {
         enabled: stack.depth > 1
         onActivated: root.back()
     }
+    Shortcut {
+        sequences: ["Ctrl+Q"]
+        // like the window's close button, also while a dialog is open'
+        context: Qt.ApplicationShortcut
+        onActivated: root.close()
+    }
 
     Rectangle {
         id: sidebar
